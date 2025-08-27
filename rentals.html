@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentals - Bruce Jay Real Estate</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/3d-effects.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-3d">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><a href="index.html" style="text-decoration: none; color: inherit;">Bruce Jay</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item-3d"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="buyers.html" class="nav-link">Buyers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="buyers.html#homes">Homes</a>
+                        <a href="buyers.html#condos">Condos</a>
+                        <a href="buyers.html#investments">Investments</a>
+                        <a href="buyers.html#land">Land</a>
+                        <a href="buyers.html#commercial">Commercial</a>
+                        <a href="buyers.html#business">Business Opportunities</a>
+                        <a href="buyers.html#hot-listings">HOT LISTINGS</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="sellers.html" class="nav-link">Sellers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="sellers.html#homes">Homes</a>
+                        <a href="sellers.html#condos">Condos</a>
+                        <a href="sellers.html#investments">Investments</a>
+                        <a href="sellers.html#land">Land</a>
+                        <a href="sellers.html#commercial">Commercial</a>
+                        <a href="sellers.html#business">Business Opportunities</a>
+                        <a href="sellers.html#sell">I WANT TO SELL</a>
+                        <a href="sellers.html#closed">CLOSED SALES</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="rentals.html" class="nav-link active">Rentals <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="#residential">Residential</a>
+                        <a href="#commercial">Commercial</a>
+                        <a href="#hot-market">Hot On The Market</a>
+                        <a href="#apply">APPLY NOW</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d"><a href="management.html" class="nav-link">Management</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="divisions.html" class="nav-link">Divisions <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="divisions.html#homes">Homes</a>
+                        <a href="divisions.html#management">Property-Management</a>
+                        <a href="divisions.html#investments">Investments</a>
+                        <a href="divisions.html#condos">Condominiums</a>
+                        <a href="divisions.html#units">2-4 Units</a>
+                        <a href="divisions.html#trades">Trades & Exchanges</a>
+                        <a href="divisions.html#short-sales">Short Sales</a>
+                        <a href="divisions.html#probate">Trust & Probate</a>
+                        <a href="divisions.html#architectural">Architectural Estates</a>
+                        <a href="divisions.html#loans">Small Business Loans</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="about.html#about-us">About Us</a>
+                        <a href="about.html#testimonial">Testimonial</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-3d" style="height: 60vh; background: linear-gradient(135deg, #6f42c1, #495057);">
+        <div class="container" style="height: 100%; display: flex; align-items: center; justify-content: center;">
+            <div class="hero-content" style="text-align: center; color: white; transform: translateZ(50px);">
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">Premium Rental Properties</h1>
+                <p style="font-size: 1.3rem; margin-bottom: 0; opacity: 0.9;">Find your perfect rental home or commercial space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Search Section -->
+    <section class="search-section-3d">
+        <div class="container">
+            <div class="search-card-3d">
+                <h2>Search Rental Properties</h2>
+                <form class="search-form-3d" id="rentalSearchForm">
+                    <div class="search-row">
+                        <div class="search-field-3d">
+                            <input type="text" id="searchLocation" placeholder="Location, Address, or ZIP Code">
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="propertyType">
+                                <option value="">Property Type</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="house">House</option>
+                                <option value="condo">Condo</option>
+                                <option value="townhouse">Townhouse</option>
+                                <option value="studio">Studio</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="rentMin">
+                                <option value="">Rent Min</option>
+                                <option value="1000">$1,000</option>
+                                <option value="1500">$1,500</option>
+                                <option value="2000">$2,000</option>
+                                <option value="3000">$3,000</option>
+                                <option value="5000">$5,000</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="rentMax">
+                                <option value="">Rent Max</option>
+                                <option value="2000">$2,000</option>
+                                <option value="3000">$3,000</option>
+                                <option value="5000">$5,000</option>
+                                <option value="8000">$8,000</option>
+                                <option value="15000">$15,000</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="beds">
+                                <option value="">Beds</option>
+                                <option value="0">Studio</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <button type="submit" class="search-btn-3d">
+                                <i class="fas fa-search"></i> Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot on the Market -->
+    <section id="hot-market" class="featured-section-3d" style="padding: 100px 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title-3d">🔥 Hot On The Market</h2>
+            <div class="featured-grid">
+                <div class="rental-card-3d featured">
+                    <div class="rental-image-container">
+                        <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider1.png" alt="Featured Rental">
+                        <div class="featured-badge">FEATURED</div>
+                        <div class="available-badge">Available Now</div>
+                    </div>
+                    <div class="rental-info">
+                        <div class="rental-price">$3,200/month</div>
+                        <h3>Luxury Waterfront Apartment</h3>
+                        <div class="rental-details">
+                            <span><i class="fas fa-bed"></i> 2 beds</span>
+                            <span><i class="fas fa-bath"></i> 2 baths</span>
+                            <span><i class="fas fa-expand-arrows-alt"></i> 1,400 sq ft</span>
+                        </div>
+                        <div class="rental-location">
+                            <i class="fas fa-map-marker-alt"></i> Marina District, San Francisco
+                        </div>
+                        <div class="rental-amenities">
+                            <span class="amenity">Parking</span>
+                            <span class="amenity">Pool</span>
+                            <span class="amenity">Gym</span>
+                        </div>
+                        <button class="btn rental-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="rental-card-3d featured">
+                    <div class="rental-image-container">
+                        <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider2.png" alt="Featured Rental">
+                        <div class="featured-badge">FEATURED</div>
+                        <div class="available-badge">Available Now</div>
+                    </div>
+                    <div class="rental-info">
+                        <div class="rental-price">$2,800/month</div>
+                        <h3>Modern Downtown Loft</h3>
+                        <div class="rental-details">
+                            <span><i class="fas fa-bed"></i> 1 bed</span>
+                            <span><i class="fas fa-bath"></i> 1 bath</span>
+                            <span><i class="fas fa-expand-arrows-alt"></i> 1,100 sq ft</span>
+                        </div>
+                        <div class="rental-location">
+                            <i class="fas fa-map-marker-alt"></i> Downtown, San Francisco
+                        </div>
+                        <div class="rental-amenities">
+                            <span class="amenity">Rooftop</span>
+                            <span class="amenity">Concierge</span>
+                            <span class="amenity">Pet-Friendly</span>
+                        </div>
+                        <button class="btn rental-btn">View Details</button>
+                    </div>
+                </div>
+                <div class="rental-card-3d featured">
+                    <div class="rental-image-container">
+                        <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider3.png" alt="Featured Rental">
+                        <div class="featured-badge">FEATURED</div>
+                        <div class="available-badge">Available Now</div>
+                    </div>
+                    <div class="rental-info">
+                        <div class="rental-price">$4,500/month</div>
+                        <h3>Family Home with Garden</h3>
+                        <div class="rental-details">
+                            <span><i class="fas fa-bed"></i> 3 beds</span>
+                            <span><i class="fas fa-bath"></i> 2 baths</span>
+                            <span><i class="fas fa-expand-arrows-alt"></i> 2,200 sq ft</span>
+                        </div>
+                        <div class="rental-location">
+                            <i class="fas fa-map-marker-alt"></i> Richmond District, San Francisco
+                        </div>
+                        <div class="rental-amenities">
+                            <span class="amenity">Garden</span>
+                            <span class="amenity">Garage</span>
+                            <span class="amenity">Fireplace</span>
+                        </div>
+                        <button class="btn rental-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Residential Rentals -->
+    <section id="residential" class="property-section-3d" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title-3d">Residential Rentals</h2>
+            <div class="filter-buttons-3d">
+                <button class="filter-btn-3d active" data-type="all">All Types</button>
+                <button class="filter-btn-3d" data-type="apartment">Apartments</button>
+                <button class="filter-btn-3d" data-type="house">Houses</button>
+                <button class="filter-btn-3d" data-type="condo">Condos</button>
+                <button class="filter-btn-3d" data-type="studio">Studios</button>
+            </div>
+            <div class="results-grid-3d" id="residentialGrid">
+                <!-- Rental properties will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Commercial Rentals -->
+    <section id="commercial" class="property-section-3d" style="padding: 100px 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title-3d">Commercial Rentals</h2>
+            <div class="filter-buttons-3d">
+                <button class="filter-btn-3d active" data-type="all">All Commercial</button>
+                <button class="filter-btn-3d" data-type="office">Office Space</button>
+                <button class="filter-btn-3d" data-type="retail">Retail</button>
+                <button class="filter-btn-3d" data-type="warehouse">Warehouse</button>
+                <button class="filter-btn-3d" data-type="restaurant">Restaurant</button>
+            </div>
+            <div class="results-grid-3d" id="commercialGrid">
+                <!-- Commercial properties will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Services -->
+    <section class="services-section-3d" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title-3d">Our Rental Services</h2>
+            <div class="services-grid">
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Property Search</h3>
+                    <p>Comprehensive search assistance to find the perfect rental property for your needs.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Viewing Coordination</h3>
+                    <p>Schedule and coordinate property viewings at times convenient for you.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h3>Application Assistance</h3>
+                    <p>Help with rental applications, documentation, and approval process.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Lease Negotiation</h3>
+                    <p>Professional negotiation of lease terms and rental conditions.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Move-in Support</h3>
+                    <p>Assistance with move-in process, inspections, and setup requirements.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Ongoing Support</h3>
+                    <p>Continued support throughout your tenancy for any rental-related needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Section -->
+    <section id="apply" class="application-section-3d" style="padding: 100px 0; background: linear-gradient(135deg, #6f42c1, #495057);">
+        <div class="container">
+            <div class="application-content" style="text-align: center; color: white; margin-bottom: 50px;">
+                <h2 style="font-size: 3rem; margin-bottom: 20px;">Ready to Apply?</h2>
+                <p style="font-size: 1.2rem; opacity: 0.9;">Start your rental application process today</p>
+            </div>
+            <div class="application-steps">
+                <div class="app-step-3d">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>1. Find Your Property</h3>
+                    <p>Browse our available rentals and select your preferred property</p>
+                </div>
+                <div class="app-step-3d">
+                    <div class="step-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>2. Submit Application</h3>
+                    <p>Complete our online application with your personal and financial information</p>
+                </div>
+                <div class="app-step-3d">
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>3. Get Approved</h3>
+                    <p>Our team will review your application and contact you with approval status</p>
+                </div>
+                <div class="app-step-3d">
+                    <div class="step-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>4. Move In</h3>
+                    <p>Sign your lease, pay deposits, and get your keys to start enjoying your new home</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#" class="btn" style="background: white; color: #6f42c1; padding: 15px 40px; font-size: 1.2rem;">
+                    <i class="fas fa-file-signature"></i> Start Application Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section-3d">
+        <div class="container">
+            <div class="contact-form-3d">
+                <h2>Have Questions About Rentals?</h2>
+                <p style="text-align: center; margin-bottom: 30px; color: #666;">
+                    Contact our rental specialists for personalized assistance
+                </p>
+                <form id="rentalContactForm">
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <select id="inquiryType" name="inquiryType">
+                                <option value="">Inquiry Type</option>
+                                <option value="residential">Residential Rental</option>
+                                <option value="commercial">Commercial Rental</option>
+                                <option value="application">Application Help</option>
+                                <option value="viewing">Schedule Viewing</option>
+                                <option value="general">General Question</option>
+                            </select>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="text" id="moveInDate" name="moveInDate" placeholder="Desired Move-in Date">
+                        </div>
+                    </div>
+                    <div class="form-field-3d">
+                        <textarea id="comments" name="comments" placeholder="Tell us about your rental needs..." rows="4"></textarea>
+                    </div><br>
+                    <button type="submit" class="submit-btn-3d">Send Inquiry</button>
+
+                    <script>
+                        // Redirect to thank you page after form submission
+                        document.getElementById("rentalContactForm").addEventListener("submit", function(e) {
+                            e.preventDefault(); // Stop normal form action
+                            window.location.href = "thankyourentals.html"; // Redirect to thank you page
+                        });
+                    </script>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-3d">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bruce Jay Real Estate</h3>
+                    <p>Premium rental properties and professional rental services</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Rental Types</h4>
+                    <ul>
+                        <li><a href="#residential">Residential</a></li>
+                        <li><a href="#commercial">Commercial</a></li>
+                        <li><a href="#hot-market">Featured Properties</a></li>
+                        <li><a href="#apply">Applications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#apply">Apply Now</a></li>
+                        <li><a href="management.html">Property Management</a></li>
+                        <li><a href="about.html#testimonial">Testimonials</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> rentals@brucejay.com</p>
+                    <div class="social-links-3d">
+                        <a href="#" class="social-link-3d"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BJA. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#disclaimer">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/3d-animations.js"></script>
+    <script src="js/property-search.js"></script>
+    <script src="js/carousel.js"></script>
+
+    <style>
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .rental-card-3d {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transform: translateZ(20px);
+            transition: all 0.4s ease;
+        }
+
+        .rental-card-3d:hover {
+            transform: translateZ(40px) rotateY(3deg);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .rental-card-3d.featured {
+            border: 2px solid #6f42c1;
+        }
+
+        .rental-image-container {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .rental-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .rental-card-3d:hover .rental-image-container img {
+            transform: scale(1.05);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #6f42c1;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .available-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #28a745;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .rental-info {
+            padding: 25px;
+        }
+
+        .rental-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #6f42c1;
+            margin-bottom: 10px;
+        }
+
+        .rental-info h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .rental-details {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            color: #666;
+            flex-wrap: wrap;
+        }
+
+        .rental-location {
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        .rental-amenities {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .amenity {
+            background: #f8f9fa;
+            color: #6f42c1;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .rental-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #6f42c1, #495057);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .rental-btn:hover {
+            background: linear-gradient(135deg, #495057, #343a40);
+            transform: translateY(-2px);
+        }
+
+        .application-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .app-step-3d {
+            text-align: center;
+            color: white;
+            transform: translateZ(30px);
+            transition: all 0.3s ease;
+        }
+
+        .app-step-3d:hover {
+            transform: translateZ(50px) scale(1.05);
+        }
+
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .app-step-3d h3 {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .app-step-3d p {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .rental-details {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .application-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>

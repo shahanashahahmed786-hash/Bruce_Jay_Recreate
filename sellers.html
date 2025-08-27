@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sellers - Bruce Jay Real Estate</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/3d-effects.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+    <main>
+
+        <body>
+    <!-- Navigation -->
+    <nav class="nav-3d">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><a href="index.html" style="text-decoration: none; color: inherit;">Bruce Jay</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item-3d"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="buyers.html" class="nav-link">Buyers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="buyers.html#homes">Homes</a>
+                        <a href="buyers.html#condos">Condos</a>
+                        <a href="buyers.html#investments">Investments</a>
+                        <a href="buyers.html#land">Land</a>
+                        <a href="buyers.html#commercial">Commercial</a>
+                        <a href="buyers.html#business">Business Opportunities</a>
+                        <a href="buyers.html#hot-listings">HOT LISTINGS</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="sellers.html" class="nav-link active">Sellers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="#homes">Homes</a>
+                        <a href="#condos">Condos</a>
+                        <a href="#investments">Investments</a>
+                        <a href="#land">Land</a>
+                        <a href="#commercial">Commercial</a>
+                        <a href="#business">Business Opportunities</a>
+                        <a href="#sell">I WANT TO SELL</a>
+                        <a href="#closed">CLOSED SALES</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="rentals.html" class="nav-link">Rentals <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="rentals.html#residential">Residential</a>
+                        <a href="rentals.html#commercial">Commercial</a>
+                        <a href="rentals.html#hot-market">Hot On The Market</a>
+                        <a href="rentals.html#apply">APPLY NOW</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d"><a href="management.html" class="nav-link">Management</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="divisions.html" class="nav-link">Divisions <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="divisions.html#homes">Homes</a>
+                        <a href="divisions.html#management">Property-Management</a>
+                        <a href="divisions.html#investments">Investments</a>
+                        <a href="divisions.html#condos">Condominiums</a>
+                        <a href="divisions.html#units">2-4 Units</a>
+                        <a href="divisions.html#trades">Trades & Exchanges</a>
+                        <a href="divisions.html#short-sales">Short Sales</a>
+                        <a href="divisions.html#probate">Trust & Probate</a>
+                        <a href="divisions.html#architectural">Architectural Estates</a>
+                        <a href="divisions.html#loans">Small Business Loans</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="about.html#about-us">About Us</a>
+                        <a href="about.html#testimonial">Testimonial</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-3d" style="height: 60vh; background: linear-gradient(135deg, #28a745, #1e7e34);">
+        <div class="container" style="height: 100%; display: flex; align-items: center; justify-content: center;">
+            <div class="hero-content" style="text-align: center; color: white; transform: translateZ(50px);">
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">Sell Your Property</h1>
+                <p style="font-size: 1.3rem; margin-bottom: 0; opacity: 0.9;">Get maximum value with our expert selling strategies</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Valuation Tool -->
+    <section class="valuation-section-3d" style="padding: 100px 0; background: #f8f9fa;">
+        <div class="container">
+            <div class="search-card-3d">
+                <h2>Get Your Property Valuation</h2>
+                <p style="text-align: center; margin-bottom: 30px; color: #666;">
+                    Find out what your property is worth in today's market
+                </p>
+                <form class="search-form-3d" id="valuationForm">
+                    <div class="search-row">
+                        <div class="search-field-3d">
+                            <input type="text" id="propertyAddress" placeholder="Property Address" required>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="propertyType" required>
+                                <option value="">Property Type</option>
+                                <option value="home">Single Family Home</option>
+                                <option value="condo">Condominium</option>
+                                <option value="townhouse">Townhouse</option>
+                                <option value="multi-unit">Multi-Unit</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="land">Land/Lot</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <input type="number" id="squareFootage" placeholder="Square Footage">
+                        </div>
+                        <div class="search-field-3d">
+                            <input type="number" id="bedrooms" placeholder="Bedrooms">
+                        </div>
+                        <div class="search-field-3d">
+                            <input type="number" id="bathrooms" placeholder="Bathrooms">
+                        </div>
+                        <div class="search-field-3d">
+                            <button type="submit" class="search-btn-3d">
+                                <i class="fas fa-calculator"></i> Get Valuation
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selling Process -->
+    <section class="process-section-3d" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title-3d">Our Selling Process</h2>
+            <div class="process-grid">
+                <div class="process-step-3d">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Property Evaluation</h3>
+                        <p>Comprehensive market analysis and property assessment to determine optimal pricing strategy.</p>
+                    </div>
+                </div>
+                <div class="process-step-3d">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Marketing Strategy</h3>
+                        <p>Professional photography, staging recommendations, and multi-channel marketing campaign.</p>
+                    </div>
+                </div>
+                <div class="process-step-3d">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Showings & Offers</h3>
+                        <p>Coordinate showings, handle inquiries, and negotiate offers to get you the best price.</p>
+                    </div>
+                </div>
+                <div class="process-step-3d">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Closing</h3>
+                        <p>Manage all paperwork, inspections, and closing details for a smooth transaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories / Closed Sales -->
+    <section id="closed" class="success-section-3d" style="padding: 100px 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title-3d">Recent Closed Sales</h2>
+            <div class="success-grid">
+                <div class="success-card-3d">
+                    <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider1.png" alt="Sold Property">
+                    <div class="success-overlay">
+                        <div class="sold-badge">SOLD</div>
+                        <div class="success-info">
+                            <h3>Luxury Waterfront Home</h3>
+                            <p class="sold-price">Sold for $1,285,000</p>
+                            <p class="sold-details">4 beds • 3 baths • 3,200 sq ft</p>
+                            <p class="sold-location">Marina District, San Francisco</p>
+                            <p class="sold-time">Sold in 12 days</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="success-card-3d">
+                    <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider2.png" alt="Sold Property">
+                    <div class="success-overlay">
+                        <div class="sold-badge">SOLD</div>
+                        <div class="success-info">
+                            <h3>Modern Downtown Condo</h3>
+                            <p class="sold-price">Sold for $875,000</p>
+                            <p class="sold-details">2 beds • 2 baths • 1,400 sq ft</p>
+                            <p class="sold-location">Downtown, San Francisco</p>
+                            <p class="sold-time">Sold in 8 days</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="success-card-3d">
+                    <img src="https://www.brucejay.com/wp-content/uploads/2018/03/slider3.png" alt="Sold Property">
+                    <div class="success-overlay">
+                        <div class="sold-badge">SOLD</div>
+                        <div class="success-info">
+                            <h3>Investment Property</h3>
+                            <p class="sold-price">Sold for $2,350,000</p>
+                            <p class="sold-details">6 beds • 4 baths • 4,500 sq ft</p>
+                            <p class="sold-location">Sunset District, San Francisco</p>
+                            <p class="sold-time">Sold in 15 days</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seller Services -->
+    <section class="services-section-3d" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title-3d">Why Choose Us to Sell Your Property</h2>
+            <div class="services-grid">
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Market Expertise</h3>
+                    <p>Deep knowledge of local markets and current trends to price your property competitively.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Professional Marketing</h3>
+                    <p>High-quality photography, virtual tours, and comprehensive marketing across all platforms.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Extensive Network</h3>
+                    <p>Access to a vast network of qualified buyers and industry professionals.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Expert Negotiation</h3>
+                    <p>Skilled negotiation to ensure you get the highest possible price for your property.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Quick Sales</h3>
+                    <p>Proven strategies to sell your property faster than the market average.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Full Service Support</h3>
+                    <p>Complete transaction management from listing to closing with dedicated support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- I Want to Sell Form -->
+    <section id="sell" class="contact-section-3d">
+        <div class="container">
+            <div class="contact-form-3d">
+                <h2>Ready to Sell? Get Started Today!</h2>
+                <p style="text-align: center; margin-bottom: 30px; color: #666;">
+                    Contact us for a free consultation and property valuation
+                </p>
+                <form id="sellContactForm">
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                        </div>
+                    </div>
+                    <div class="form-field-3d">
+                        <input type="text" id="propertyAddress" name="propertyAddress" placeholder="Property Address" required>
+                    </div><br>
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <select id="propertyType" name="propertyType">
+                                <option value="">Property Type</option>
+                                <option value="home">Single Family Home</option>
+                                <option value="condo">Condominium</option>
+                                <option value="townhouse">Townhouse</option>
+                                <option value="multi-unit">Multi-Unit</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="land">Land/Lot</option>
+                            </select>
+                        </div>
+                        <div class="form-field-3d">
+                            <select id="timeframe" name="timeframe">
+                                <option value="">When do you want to sell?</option>
+                                <option value="immediately">Immediately</option>
+                                <option value="1-3months">Within 1-3 months</option>
+                                <option value="3-6months">Within 3-6 months</option>
+                                <option value="6+months">6+ months</option>
+                                <option value="exploring">Just exploring</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field-3d">
+                        <textarea id="comments" name="comments" placeholder="Tell us about your property and goals..." rows="4"></textarea>
+                    </div><br>
+                    <button type="submit" class="submit-btn-3d">Get Free Consultation</button>
+
+                    <script>
+                        // Redirect to thank you page after form submission
+                        document.getElementById("sellContactForm").addEventListener("submit", function(e) {
+                            e.preventDefault(); // Stop normal form action
+                            window.location.href = "thankyousellers.html"; // Redirect to thank you page
+                        });
+                    </script>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    </main>
+    <style>
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .process-step-3d {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transform: translateZ(20px);
+            transition: all 0.3s ease;
+        }
+
+        .process-step-3d:hover {
+            transform: translateZ(40px) rotateY(5deg);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #28a745, #1e7e34);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .step-content p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .success-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .success-card-3d {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            transform: translateZ(20px);
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .success-card-3d:hover {
+            transform: translateZ(40px) rotateY(3deg);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .success-card-3d img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .success-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(40, 167, 69, 0.9), rgba(30, 126, 52, 0.9));
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .sold-badge {
+            background: #fff;
+            color: #28a745;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-align: center;
+            width: fit-content;
+            margin-bottom: 20px;
+        }
+
+        .success-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .sold-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .sold-details, .sold-location, .sold-time {
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .process-step-3d {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .success-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+     <!-- Footer -->
+    <footer class="footer-3d">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bruce Jay Real Estate</h3>
+                    <p>Maximizing value for property sellers since 1995</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Selling Services</h4>
+                    <ul>
+                        <li><a href="#homes">Homes</a></li>
+                        <li><a href="#condos">Condos</a></li>
+                        <li><a href="#investments">Investments</a></li>
+                        <li><a href="#commercial">Commercial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#sell">Free Consultation</a></li>
+                        <li><a href="#closed">Closed Sales</a></li>
+                        <li><a href="about.html#testimonial">Testimonials</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@brucejay.com</p>
+                    <div class="social-links-3d">
+                        <a href="#" class="social-link-3d"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BJA. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#disclaimer">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/3d-animations.js"></script>
+    <script src="js/property-search.js"></script>
+    <script src="js/carousel.js"></script>
+
+</body>
+</html>

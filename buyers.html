@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyers - Bruce Jay Real Estate</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/3d-effects.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-3d">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><a href="index.html" style="text-decoration: none; color: inherit;">Bruce Jay</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item-3d"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="buyers.html" class="nav-link active">Buyers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="#homes">Homes</a>
+                        <a href="#condos">Condos</a>
+                        <a href="#investments">Investments</a>
+                        <a href="#land">Land</a>
+                        <a href="#commercial">Commercial</a>
+                        <a href="#business">Business Opportunities</a>
+                        <a href="#hot-listings">HOT LISTINGS</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="sellers.html" class="nav-link">Sellers <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="sellers.html#homes">Homes</a>
+                        <a href="sellers.html#condos">Condos</a>
+                        <a href="sellers.html#investments">Investments</a>
+                        <a href="sellers.html#land">Land</a>
+                        <a href="sellers.html#commercial">Commercial</a>
+                        <a href="sellers.html#business">Business Opportunities</a>
+                        <a href="sellers.html#sell">I WANT TO SELL</a>
+                        <a href="sellers.html#closed">CLOSED SALES</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="rentals.html" class="nav-link">Rentals <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="rentals.html#residential">Residential</a>
+                        <a href="rentals.html#commercial">Commercial</a>
+                        <a href="rentals.html#hot-market">Hot On The Market</a>
+                        <a href="rentals.html#apply">APPLY NOW</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d"><a href="management.html" class="nav-link">Management</a></li>
+                <li class="nav-item-3d dropdown">
+                    <a href="divisions.html" class="nav-link">Divisions <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="divisions.html#homes">Homes</a>
+                        <a href="divisions.html#management">Property-Management</a>
+                        <a href="divisions.html#investments">Investments</a>
+                        <a href="divisions.html#condos">Condominiums</a>
+                        <a href="divisions.html#units">2-4 Units</a>
+                        <a href="divisions.html#trades">Trades & Exchanges</a>
+                        <a href="divisions.html#short-sales">Short Sales</a>
+                        <a href="divisions.html#probate">Trust & Probate</a>
+                        <a href="divisions.html#architectural">Architectural Estates</a>
+                        <a href="divisions.html#loans">Small Business Loans</a>
+                    </div>
+                </li>
+                <li class="nav-item-3d dropdown">
+                    <a href="about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-3d">
+                        <a href="about.html#about-us">About Us</a>
+                        <a href="about.html#testimonial">Testimonial</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-3d" style="height: 60vh; background: linear-gradient(135deg, #007bff, #0056b3);">
+        <div class="container" style="height: 100%; display: flex; align-items: center; justify-content: center;">
+            <div class="hero-content" style="text-align: center; color: white; transform: translateZ(50px);">
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">Find Your Dream Property</h1>
+                <p style="font-size: 1.3rem; margin-bottom: 0; opacity: 0.9;">Discover the perfect home, investment, or commercial property</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Search Section -->
+    <section class="search-section-3d">
+        <div class="container">
+            <div class="search-card-3d">
+                <h2>Search Properties</h2>
+                <form class="search-form-3d" id="propertySearchForm">
+                    <div class="search-row">
+                        <div class="search-field-3d">
+                            <input type="text" id="searchLocation" placeholder="City, Postal Code, Address, or Listing ID">
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="priceMin">
+                                <option value="">Price Min</option>
+                                <option value="100000">$100,000</option>
+                                <option value="200000">$200,000</option>
+                                <option value="300000">$300,000</option>
+                                <option value="500000">$500,000</option>
+                                <option value="1000000">$1,000,000</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="priceMax">
+                                <option value="">Price Max</option>
+                                <option value="300000">$300,000</option>
+                                <option value="500000">$500,000</option>
+                                <option value="1000000">$1,000,000</option>
+                                <option value="2000000">$2,000,000</option>
+                                <option value="5000000">$5,000,000</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="beds">
+                                <option value="">Beds</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                                <option value="5">5+</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <select id="baths">
+                                <option value="">Baths</option>
+                                <option value="1">1+</option>
+                                <option value="2">2+</option>
+                                <option value="3">3+</option>
+                                <option value="4">4+</option>
+                            </select>
+                        </div>
+                        <div class="search-field-3d">
+                            <button type="submit" class="search-btn-3d">
+                                <i class="fas fa-search"></i> Search
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Categories -->
+    <section class="categories-section-3d" style="padding: 100px 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title-3d">Property Categories</h2>
+            <div class="filter-buttons-3d">
+                <button class="filter-btn-3d active" data-category="all">All Properties</button>
+                <button class="filter-btn-3d" data-category="homes">Homes</button>
+                <button class="filter-btn-3d" data-category="condos">Condos</button>
+                <button class="filter-btn-3d" data-category="investments">Investments</button>
+                <button class="filter-btn-3d" data-category="land">Land</button>
+                <button class="filter-btn-3d" data-category="commercial">Commercial</button>
+                <button class="filter-btn-3d" data-category="business">Business</button>
+            </div>
+            
+            <!-- Property Sections -->
+            <div id="homes" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Residential Homes</h3>
+                <div class="results-grid-3d" id="homesGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="condos" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Condominiums</h3>
+                <div class="results-grid-3d" id="condosGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="investments" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Investment Properties</h3>
+                <div class="results-grid-3d" id="investmentsGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="land" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Land & Lots</h3>
+                <div class="results-grid-3d" id="landGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="commercial" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Commercial Properties</h3>
+                <div class="results-grid-3d" id="commercialGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="business" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px;">Business Opportunities</h3>
+                <div class="results-grid-3d" id="businessGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <div id="hot-listings" class="property-category">
+                <h3 style="text-align: center; margin: 40px 0 30px; color: #dc3545;">🔥 HOT LISTINGS</h3>
+                <div class="results-grid-3d" id="hotListingsGrid">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buyer Services -->
+    <section class="services-section-3d" style="padding: 100px 0; background: white;">
+        <div class="container">
+            <h2 class="section-title-3d">Our Buyer Services</h2>
+            <div class="services-grid">
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Property Search</h3>
+                    <p>We'll help you find the perfect property that matches your criteria and budget.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Market Analysis</h3>
+                    <p>Get detailed market analysis and pricing insights for informed decision making.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Negotiation</h3>
+                    <p>Expert negotiation services to get you the best deal possible on your purchase.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Contract Management</h3>
+                    <p>Professional handling of all contracts and legal documentation for your transaction.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Closing Support</h3>
+                    <p>Complete support through the closing process to ensure a smooth transaction.</p>
+                </div>
+                <div class="service-card-3d">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Post-Purchase Support</h3>
+                    <p>Continued support after your purchase with recommendations and resources.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section-3d">
+        <div class="container">
+            <div class="contact-form-3d">
+                <h2>Ready to Buy? Let's Talk!</h2>
+                <p style="text-align: center; margin-bottom: 30px; color: #666;">
+                    Contact us today to start your property search journey
+                </p>
+                <form id="buyerContactForm">
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field-3d">
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-field-3d">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                        </div>
+                    </div>
+                    <div class="form-field-3d">
+                        <select id="propertyType" name="propertyType">
+                            <option value="">Property Type of Interest</option>
+                            <option value="home">Residential Home</option>
+                            <option value="condo">Condominium</option>
+                            <option value="investment">Investment Property</option>
+                            <option value="land">Land/Lot</option>
+                            <option value="commercial">Commercial Property</option>
+                            <option value="business">Business Opportunity</option>
+                        </select>
+                    </div><br>
+                    <div class="form-field-3d">
+                        <input type="text" id="budget" name="budget" placeholder="Budget Range (e.g., $500K - $800K)">
+                    </div><br>
+                    <div class="form-field-3d">
+                        <textarea id="comments" name="comments" placeholder="Tell us about your ideal property..." rows="4"></textarea>
+                    </div><br>
+                    <button type="submit" class="submit-btn-3d">Get Started</button>
+
+                     <script>
+                // Redirect to thank you page after form submission
+                document.getElementById("buyerContactForm").addEventListener("submit", function(e) {
+                    e.preventDefault(); // Stop normal form action
+                    window.location.href = "thankyoubuyers.html"; // Redirect to thank you page
+                });
+                </script>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-3d">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bruce Jay Real Estate</h3>
+                    <p>Your trusted partner in finding the perfect property</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="buyers.html">Buyers</a></li>
+                        <li><a href="sellers.html">Sellers</a></li>
+                        <li><a href="rentals.html">Rentals</a></li>
+                        <li><a href="management.html">Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Property Types</h4>
+                    <ul>
+                        <li><a href="#homes">Homes</a></li>
+                        <li><a href="#condos">Condos</a></li>
+                        <li><a href="#investments">Investments</a></li>
+                        <li><a href="#commercial">Commercial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@brucejay.com</p>
+                    <div class="social-links-3d">
+                        <a href="#" class="social-link-3d"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link-3d"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BJA. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#disclaimer">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/3d-animations.js"></script>
+    <script src="js/property-search.js"></script>
+    <script src="js/carousel.js"></script>
+</body>
+</html>
